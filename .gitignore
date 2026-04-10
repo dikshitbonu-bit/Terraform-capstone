@@ -1,0 +1,32 @@
+# Terraform core
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Terraform lock file (optional choice)
+# Keep this if working in team, ignore if solo
+# .terraform.lock.hcl
+
+# Variable files (may contain secrets)
+*.tfvars
+*.tfvars.json
+
+# CLI config files
+.terraformrc
+terraform.rc
+
+# Plan files
+*.tfplan
+
+# Sensitive key files 🔐
+*.pem
+*.key
+capstone-key
+capstone-key.pub
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
